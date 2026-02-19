@@ -1,0 +1,5 @@
+faiss-cpu>=1.8.0
+numpy>=1.26.0
+requests>=2.31.0
+sentence-transformers>=2.7.0
+pypdf>=4.2.0
